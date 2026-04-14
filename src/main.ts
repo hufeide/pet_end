@@ -22,7 +22,7 @@ const createWindow = () => {
   if (devServerUrl) {
     mainWindow.loadURL(devServerUrl);
   } else {
-    mainWindow.loadFile(path.join(__dirname, '../renderer/index.html'));
+    mainWindow.loadFile(path.join(__dirname, '../renderer/main_window/index.html'));
   }
 
   // Open the DevTools.
